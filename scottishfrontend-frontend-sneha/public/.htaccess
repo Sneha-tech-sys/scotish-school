@@ -1,0 +1,18 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # 301 Permanent Redirects for old URLs (SEO Friendly)
+  RewriteRule ^about/overview/?$ /about/school-overview [R=301,L]
+  RewriteRule ^about/promoters/?$ /about/core-management [R=301,L]
+  RewriteRule ^nursery-school-in-gurgaon/?$ /academics/nursery-school [R=301,L]
+  RewriteRule ^delhi-ncr/?$ /academics/delhi-ncr [R=301,L]
+  RewriteRule ^primary-school-in-gurgaon/?$ /academics/primary-school [R=301,L]
+
+  # React Router fallback (Single Page App routing)
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-l
+  RewriteRule . /index.html [L]
+</IfModule>

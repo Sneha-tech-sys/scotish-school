@@ -1,0 +1,59 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+
+.overlayshade{
+    background:$gradient-shadow;
+    z-index: 1;
+    height: 8rem;
+    width: 100%;
+}
+
+.clanContent {
+    .sprtImgbx {
+        transition: all 0.4s ease;
+        border-radius: 1rem;
+        
+        &:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+            
+            .hoverImg img {
+                filter: brightness(1.05);
+            }
+        }
+    }
+
+    .hoverImg {
+        height: 15.5rem;    
+        overflow: hidden;
+        border-radius: 1rem;
+
+        img {
+            transition: all 0.4s ease;
+        }
+
+        img:hover {
+            scale: 1 !important;
+        }
+    }
+}
+
+.heading-size{
+    h4{
+        font-size: 1.3rem;
+    }
+}
+
+@include mobile{
+    .clanContent .hoverImg{
+        height: 10rem;
+    }
+    .classesbox ul li{
+        font-size: $font-14;
+    }
+    .designer{
+        width: 100%;
+        height: 100%;
+    } 
+}

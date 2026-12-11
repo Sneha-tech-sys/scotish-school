@@ -1,0 +1,70 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.classesbox {
+  background-color: rgba($secondary-colorY, 0.1);
+
+  h4 {
+    font-size: 1rem;
+    color: $primary-color;
+  }
+
+  ul {
+    margin-bottom: 0;
+  }
+}
+
+.currirculum-page {
+
+  .pageLayoutLeft-content ul li {
+    color: $text-color;
+    font-size: $font-14;
+  }
+
+  .bydclassroom {
+    .featurebx {
+      transition: all 0.4s ease;
+
+      .featureicons {
+        width: 30px;
+        aspect-ratio: 1/1;
+        transition: all 0.4s ease;
+      }
+
+      h4 {
+        transition: all 0.4s ease;
+      }
+
+      &:hover {
+        background: rgba($primary-color, 0.1) !important;
+
+        h4 {
+          scale: 1.1;
+        }
+
+        .featureicons {
+          scale: 1.1;
+        }
+
+        p {
+          color: var(--bs-black);
+        }
+      }
+    }
+  }
+
+}
+
+.schoolimgbx {
+  height: 30rem;
+
+  @include mobile {
+    height: auto;
+  }
+}
+
+.podcast {
+  .podvidbox {
+    height: 33rem;
+  }
+}

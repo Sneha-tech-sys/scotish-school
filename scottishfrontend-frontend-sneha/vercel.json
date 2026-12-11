@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/academics/:slug",
+      "destination": "/api/og.js"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

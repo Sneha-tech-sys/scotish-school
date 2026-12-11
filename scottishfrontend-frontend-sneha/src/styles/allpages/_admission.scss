@@ -1,0 +1,175 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.admission-faq-section {
+  @include mobile {
+    .admission-faq-content {
+      margin-left: 0;
+    }
+    .innerTitle {
+      margin-top: 3rem;
+    }
+  }
+}
+
+.admission-process-step {
+  p {
+    // display: flex;
+    // flex-direction: column;
+    gap: 6px;
+    a {
+      margin-right: 10px;
+      width: fit-content;
+    }
+  }
+  a {
+    text-decoration: none;
+    position: relative;
+    font-weight: 500;
+    color: $text-color;
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 1px;
+      bottom: -2px;
+      left: 0;
+      background-color: $primary-color;
+      transform: scaleX(0);
+      transform-origin: bottom right;
+      transition: transform 0.4s ease-out;
+    }
+
+    &:hover {
+      color: $primary-color;
+      &::after {
+        transform: scaleX(1);
+        transform-origin: bottom left;
+      }
+    }
+  }
+}
+
+.mid_termadmission {
+  a {
+    transition: $transition-a;
+    display: inline-block;
+  }
+
+  .primary-color {
+    color: $primary-color;
+    text-underline-offset: 4px;
+    text-decoration-color: rgba($primary-color, 0.3);
+
+    &:hover {
+      transform: translateX(5px);
+      text-decoration-color: $primary-color;
+    }
+  }
+}
+
+.eligibility-criteria {
+  .custom-flex-table {
+    border: 1px solid $bg-three;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: var(--bs-white);
+    box-shadow: $box-shadow-3;
+    width: 100%;
+    max-width: 600px;
+
+    .table-header {
+      display: flex;
+      background-color: $bg-five;
+      border-bottom: 1px solid $bg-three;
+
+      .header-cell {
+        padding: 0.5rem 1.5rem;
+        font-weight: bold;
+        color: $tint-black;
+        flex: 1;
+
+        &:not(:last-child) {
+          border-right: 1px solid $bg-three;
+        }
+      }
+    }
+
+    .table-row {
+      display: flex;
+      border-bottom: 1px solid $bg-three;
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      .data-cell {
+        padding: 0.5rem 1.5rem;
+        color: var(--bs-black);
+        flex: 1;
+        font-family: $font-secondary;
+        font-size: $font-14;
+        display: inline-flex;
+        align-items: center;
+
+        &:not(:last-child) {
+          border-right: 1px solid $bg-three;
+        }
+      }
+    }
+  }
+}
+
+.important-note {
+  background-color: rgba($primary-color, 0.1);
+  font-size: $font-14;
+  p {
+    color: $tint-black;
+    margin-bottom: 0;
+  }
+}
+
+.pageLayoutLeft-content {
+  span,
+  h3,
+  h2 {
+    font-size: 20px;
+  }
+  .accordion-item {
+    h2 span,
+    span {
+      font-size: 1rem !important;
+    }
+  }
+}
+p {
+  font-size: $font-14;
+}
+
+strong {
+  color: $primary-color;
+}
+ul {
+  color: $text-color;
+  font-family: $font-secondary;
+}
+ol {
+  padding-left: 1rem;
+  li {
+    font-size: $font-14;
+    color: $text-color;
+    font-family: $font-secondary;
+  }
+}
+.clicklink {
+  &:hover {
+    color: $primary-color;
+  }
+}
+
+.eligibility-page{
+  p{
+    margin-bottom: 0;
+  }
+}
